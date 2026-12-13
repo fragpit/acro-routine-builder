@@ -431,11 +431,10 @@ sort (default) ranks the field as it finished; Name sort is
 alphabetical. Pilots without a published score appear last under
 score sort.
 
-The competition and result data is bundled with the app from a
-local snapshot, not fetched from acroworldtour.com at runtime.
-The snapshot is refreshed manually on releases, so very recent
-events may take a few weeks to appear. The picker shows the
-snapshot date at the top so you can tell how stale the data is.
+The app bundles a snapshot of flights from closed solo competitions,
+including archived flights from earlier snapshots. The snapshot is refreshed
+manually on releases, so very recent events may take a few weeks to appear.
+The picker shows the snapshot date at the top.
 
 ## Mobile vs desktop
 

@@ -45,8 +45,8 @@ Live app: <https://fragpit.github.io/acro-routine-builder/>
 - Free-form program notes editor (right-side panel on desktop, bottom-sheet
   on mobile); imports from acroworldtour.com pre-fill it with the per-run
   judges' notes
-- Import a pilot's routine from a past acroworldtour.com competition
-  (bundled snapshot, refreshed via `npm run snapshot:awt`)
+- Import a pilot's published routine from a past acroworldtour.com
+  competition (bundled snapshot, refreshed via `npm run snapshot:awt`)
 - Share a routine via a short URL backed by a Cloudflare Worker
   (links expire after 7 days). `Import link` accepts the URL or
   bare id from clipboard / manual paste - useful inside the
