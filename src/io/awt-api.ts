@@ -1,20 +1,18 @@
 /**
  * AWT data access. Reads from a local snapshot bundled with the app
- * (`public/awt-snapshot/`) instead of hitting api.acroworldtour.com at
- * runtime. The snapshot is refreshed manually via `npm run snapshot:awt`.
+ * (`public/awt-snapshot/`). Refresh it with `npm run snapshot:awt`, which
+ * assembles competition and run responses from the public AWT API.
  *
  * Function names are kept (`fetchCompetitions`, `fetchCompetition`) so the
- * UI and mapping layers don't need to change. Types still mirror the AWT
- * API response shape - the snapshot stores raw API JSON verbatim.
+ * UI and mapping layers use the same snapshot format across API versions.
  */
 
 const SNAPSHOT_BASE = `${import.meta.env.BASE_URL}awt-snapshot`;
 
 export interface AwtCompetitionSummary {
   /**
-   * MongoDB ObjectId as string. The AWT API exposes it verbatim as `_id`
-   * (not `id`), and the snapshot preserves that - keep the underscore or
-   * `fetchCompetition(comp._id)` will resolve to `.../undefined.json`.
+   * Stable competition ID used as the snapshot filename. The updater stores
+   * the API's `id` under the snapshot's existing `_id` field.
    */
   _id: string;
   name: string;

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Refresh AWT imports from the new results API and retain archived flights.
+
 ## v0.9.18
 
 - AWT import snapshot now includes Roq'Acro 2026 results.
